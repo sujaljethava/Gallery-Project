@@ -1,0 +1,83 @@
+/* Main Container Grid - 5 per row */
+.img-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 20px;
+    height: 70vh;
+}
+
+/* Image Card */
+.img-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: 0.3s ease-in-out;
+}
+
+.img-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+/* Image */
+.pic {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Author text */
+.author {
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Loading text */
+.loading {
+    grid-column: 1 / -1; 
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 30px 0;
+    align-content: center;
+}
+
+/* Pagination Buttons */
+button {
+    padding: 10px 20px;
+    background: #007bff;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 10px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Page number center */
+h1 {
+    display: inline-block;
+    margin: 0 20px;
+    font-size: 28px;
+}
+
+.navi-btn {
+	display: flex;
+	justify-content: center;
+	/* align-content: center; */
+	align-items: center;
+	/* margin: 0 auto; */
+	/* margin-left: auto; */
+	/* margin-right: auto; */
+    padding-top: 30px;
+}
